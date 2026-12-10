@@ -9,7 +9,7 @@ from starlette.exceptions import HTTPException as StarletteHTTPException
 
 logger = logging.getLogger("todo")
 
-# Понятные названия полей для сообщений пользователю
+
 FIELD_NAMES = {
     "title": "Название",
     "description": "Описание",
