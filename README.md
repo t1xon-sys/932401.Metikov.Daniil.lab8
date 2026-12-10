@@ -5,7 +5,7 @@
 **Цель:** Создать персональный список задач с приоритетами и статусами.
 
 
-**Стек:** HTML5, CSS3 (Flex/Grid), JS ES6+ (модули, fetch, async/await) · Python 3.10+, FastAPI, Uvicorn · SQLite.
+**Стек:** HTML5, CSS3, JS ES6+  · Python 3.10+, FastAPI, Uvicorn · SQLite.
 
 ## Возможности
 
