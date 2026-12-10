@@ -21,7 +21,7 @@ self.addEventListener('install', (event) => {
   );
 });
 
-// Активация: удаляем кэши старых версий
+
 self.addEventListener('activate', (event) => {
   const actual = [STATIC_CACHE, API_CACHE];
   event.waitUntil(
