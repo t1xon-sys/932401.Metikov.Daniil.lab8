@@ -57,7 +57,7 @@ function renderProgress({ total, done, percent_done: percent }) {
   $('#progress-fill').style.width = `${percent}%`;
   const bar = $('#progress-bar');
   bar.setAttribute('aria-valuenow', String(percent));
-  bar.setAttribute('aria-valuetext', `${percent}% — выполнено ${done} из ${total}`);
+  bar.setAttribute('aria-valuetext', `${percent}% - выполнено ${done} из ${total}`);
 }
 
 function formatDate(sqlDate) {
