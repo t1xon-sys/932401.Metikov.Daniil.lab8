@@ -32,9 +32,9 @@ venv\Scripts\python -m uvicorn app.main:app --reload --port 8080
 ```
 
 Откройте в браузере:
-- приложение — http://127.0.0.1:8080
+- приложение - http://127.0.0.1:8080
 
-Остановить сервер — `Ctrl + C` в терминале.
+Остановить сервер - `Ctrl + C` в терминале.
 
 Файл БД `todo.db` создаётся автоматически в корне проекта при первом запуске.
 
@@ -47,7 +47,7 @@ venv\Scripts\python -m uvicorn app.main:app --reload --port 8080
 | Поле          | Тип      | Ограничения                                              |
 |---------------|----------|----------------------------------------------------------|
 | `id`          | INTEGER  | PRIMARY KEY                                              |
-| `title`       | TEXT     | NOT NULL (на сервере — не пустое, до 200 символов)       |
+| `title`       | TEXT     | NOT NULL (на сервере - не пустое, до 200 символов)       |
 | `description` | TEXT     | может быть NULL (до 2000 символов)                       |
 | `priority`    | TEXT     | `CHECK(priority IN ('low','medium','high'))`, по умолчанию `medium` |
 | `status`      | TEXT     | `CHECK(status IN ('pending','in_progress','done'))`, по умолчанию `pending` |
@@ -69,7 +69,7 @@ CREATE INDEX IF NOT EXISTS idx_tasks_created_at ON tasks(created_at);
 
 ## API
 
-Базовый путь: `/api/tasks`. Тело запросов и ответов — JSON.
+Базовый путь: `/api/tasks`. Тело запросов и ответов - JSON.
 
 | Метод  | Путь                  | Описание                                   | Успех |
 |--------|-----------------------|--------------------------------------------|-------|
@@ -104,7 +104,7 @@ CREATE INDEX IF NOT EXISTS idx_tasks_created_at ON tasks(created_at);
 
 Обязательно только `title`; `priority` и `status` по умолчанию `medium` и `pending`.
 
-**Ответ — задача:**
+**Ответ - задача:**
 
 ```json
 {
@@ -132,7 +132,7 @@ CREATE INDEX IF NOT EXISTS idx_tasks_created_at ON tasks(created_at);
   "error": {
     "code": 400,
     "message": "Некорректные данные запроса",
-    "details": ["Приоритет: допустимые значения — 'low', 'medium' or 'high'"]
+    "details": ["Приоритет: допустимые значения - 'low', 'medium' or 'high'"]
   }
 }
 ```
