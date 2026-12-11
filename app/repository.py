@@ -3,9 +3,6 @@ from typing import Optional
 
 from .database import get_connection
 
-# Белый список колонок, которые можно менять через UPDATE.
-# Имена колонок нельзя передать как параметр "?", поэтому берём их только отсюда —
-# это защищает динамический UPDATE от SQL-инъекций.
 UPDATABLE_COLUMNS = ("title", "description", "priority", "status")
 
 
